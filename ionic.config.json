@@ -1,0 +1,7 @@
+{
+  "name": "RyR",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "angular"
+}
